@@ -41,12 +41,15 @@ if (app.Environment.IsDevelopment())
     app.MapOpenApi();
 }
 
-
-app.UseHttpsRedirection();
+if (!app.Environment.IsDevelopment())
+{
+    app.UseHttpsRedirection();
+}
 
 app.UseExceptionHandlingMiddleware();
 app.UseRouting();
 app.UseSwagger();
+app.UseCors();
 app.UseSwaggerUI();
 app.UseAuthentication();
 app.UseAuthorization();
