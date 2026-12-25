@@ -1,0 +1,23 @@
+@Cartly.Users.Api_HostAddress = http://localhost:5006
+
+### Register a new user
+POST {{Cartly.Users.Api_HostAddress}}/api/auth/register
+Content-Type: application/json
+
+{
+  "personName": "Test User",
+  "email": "test@example.com",
+  "password": "P@ssw0rd",
+  "gender": "Male"
+}
+
+### Login with the registered user
+POST {{Cartly.Users.Api_HostAddress}}/api/auth/login
+Content-Type: application/json
+
+{
+  "email": "test@example.com",
+  "password": "P@ssw0rd"
+}
+
+###

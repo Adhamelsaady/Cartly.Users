@@ -1,0 +1,9 @@
+using Cartly.Users.Core.DTO;
+
+namespace Cartly.Users.Core.ServiceContracts;
+
+public interface IUserService
+{
+    Task <AuthenticationResponse?> Login(LoginRequest loginRequest);
+    Task<AuthenticationResponse?> Register(RegisterRequest registerRequest);
+}
