@@ -46,7 +46,8 @@ coverage*.xml
 .env
 .env.*
 *.pfx
-appsettings.*.local.json
+appsettings.json
+appsettings.*.json
 secrets.json
 
 # OS files
